@@ -1,0 +1,6 @@
+{
+  "name": "Starbucks Coffee House",
+  "description": "A premium, responsive online coffee house experience featuring our handcrafted espresso beverages, seasonal favorites, customer rewards, store locations, and an AI-powered personalized coffee recommender.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
